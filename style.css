@@ -1,0 +1,115 @@
+        .form-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #b7eeeeff; 
+            font-family: Arial, sans-serif;
+        }
+
+        
+        form {
+            background-color: darkcyan;
+            padding: 30px;
+            border-radius: 10px;
+            box-decoration-break: 60px;
+            width: 300px;
+        }
+
+        input[type="text"] {
+            background-color:  whitesmoke;
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            border-color: pink;
+        }
+
+        input[type="text"]:hover {
+          background-color: #c46ef6ff;
+
+        }
+
+        input[type="submit"] {
+            background-color: #f95ecdff;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #c46ef6ff;
+        }
+
+        .success-message {
+            color: rgb(6, 235, 44);         
+            font-weight: bold;          
+            font-size: 18px;       
+            text-align: center;        
+            margin-top: 30px;           
+            background-color: #024050;  
+            padding: 10px 15px;         
+            border: 1px solid green;    
+            border-radius: 100px;
+        } 
+
+        .VIEW-DATA-LINK {
+            display: block;
+            background-color: #024050;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 100px;
+            margin-top: 10px; 
+            text-align: center;     
+        }
+
+         .VIEW-DATA-LINK:hover{
+            background-color: #f20979;
+         }
+
+        .error-message {
+            color: rgb(100, 4, 4);
+            font-size: 16px;
+            display: block;  
+        }
+
+        .table-container {
+            text-align: center;
+            width: 100%;
+            max-width: 800px;
+            border-collapse: collapse;
+            margin: 0 auto;
+            background-color: #fff;   
+        }
+
+        .table-container th, .table-container td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .table-container th {
+            background-color: #cba3eb;
+            color: white;
+        }
+
+        .table-container tr:nth-child(even) {
+           background-color: #f2f2f2;
+        }
+
+        .body{
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }

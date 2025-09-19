@@ -1,0 +1,35 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+
+    <div class="form-container">
+        <form action="student.php" method="POST">
+
+        Enter Your Name: 
+        <input type="text" name="Name" id="Name" required 
+        pattern="[A-Za-z\s]+" title="Name can contain only alphabets,not numbers"> 
+        <span id="nameError" class="error-message"></span>
+        <br>
+
+        Enter Your Enrollment: 
+        <input type="text" name="Enrollment" id="Enrollment" required 
+        pattern="\d{12}" title="Enrollment number must be exactly 12 digits and contains only numbers,not alphabets">
+        <span id="enrollError" class="error-message"></span>
+        <br>
+
+        Enter Your Contact:
+        <input type="text" name="Contact" id="Contact" required 
+        pattern="\d{10}" title="Contact number must be exactly 10 digits and contains only numbers,not alphabets.">
+        <span id="contactError" class="error-message"></span>
+        <br><br>
+
+        <input type="submit" name="submit" value="Submit Query" required><br><br>
+    </form>
+    </div>
+    <script src="form_validation.js"></script>
+</body>
+</html>
